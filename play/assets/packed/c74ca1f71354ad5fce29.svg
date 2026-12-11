@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+   <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="64.305" y1="0.116" x2="64.306" y2="128">
+    <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+    <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+   </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <path fill="url(#id0)" d="M64 0 C73.539 66.737 74.604 33.457 64.065 100.074 C54.525 33.337 53.459 66.617 64 0 Z M76.776 66.07 C63.638 108.032 100.179 147.027 128 117.897 C97.434 132.026 81.011 84.55 76.776 66.07 Z M51.224 66.07 C64.362 108.032 27.821 147.027 0 117.897 C30.566 132.026 46.989 84.55 51.224 66.07 Z" />
+ </g>
+</svg>

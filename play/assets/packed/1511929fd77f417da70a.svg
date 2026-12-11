@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"
+viewBox="0 0 128000 128000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="128000" y1="30990" x2="128000" y2="158990">
+     <stop offset="0" stop-opacity="1" stop-color="#E86462"/>
+     <stop offset="1" stop-opacity="1" stop-color="#E04D4B"/>
+    </linearGradient>
+    <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="128000" y1="-47480" x2="128010" y2="80520">
+     <stop offset="0" stop-opacity="1" stop-color="#E86462"/>
+     <stop offset="1" stop-opacity="1" stop-color="#E04D4B"/>
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2010546530416">
+   <path fill="url(#id0)" d="M0 66590c21490,-24490 48730,-11780 64000,9200 15270,-20980 42510,-33690 64000,-9200 -28550,-630 -46180,13310 -64000,39210 -17820,-25900 -35450,-39840 -64000,-39210z"/>
+   <path fill="url(#id1)" d="M64000 61960c-9910,-18780 -18560,-28970 -43380,-35620 10680,-9930 28950,-12990 43380,7010 14430,-20000 32700,-16940 43380,-7010 -24820,6650 -33470,16840 -43380,35620z"/>
+  </g>
+ </g>
+</svg>

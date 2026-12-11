@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="9.221" y1="0" x2="9.223" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E5C55A" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="42.452" y1="0" x2="42.451" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E5C55A" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="118.779" y1="0" x2="118.778" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E5C55A" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <g id="_1526262272976">
+   <path fill="url(#id0)" d="M112.021 33.992 C87.879 49.121 73.836 49.553 76.693 83.908 C80.691 78.698 89.3 74.569 95.399 77.495 C88.749 84.689 80.969 108.002 80.969 118.38 C83.665 112.064 85.786 105.508 89.467 99.622 C99.988 82.803 128.77 72.208 122.656 45.962 C112.502 68.871 105.02 70.555 80.969 76.159 C81.478 53.238 105.526 50.068 119.001 42.04 C126.466 37.593 128 32.547 128 24.05 C128 19.037 124.224 11.386 121.587 9.62 C125.92 19.387 120.798 28.492 112.021 33.992 Z" />
+   <path fill="url(#id1)" d="M15.979 33.992 C40.121 49.121 54.164 49.553 51.307 83.908 C47.309 78.698 38.7 74.569 32.601 77.495 C39.251 84.689 47.031 108.002 47.031 118.38 C44.335 112.064 42.214 105.508 38.533 99.622 C28.012 82.803 -0.77 72.208 5.344 45.962 C15.498 68.871 22.98 70.555 47.031 76.159 C46.522 53.238 22.474 50.068 8.999 42.04 C1.534 37.593 0 32.547 0 24.05 C0 19.037 3.776 11.386 6.413 9.62 C2.08 19.387 7.202 28.492 15.979 33.992 Z" />
+   <path fill="url(#id2)" d="M63.983 66.539 C63.897 66.539 54.151 28.751 53.178 24.852 L74.822 24.852 C73.856 28.685 64.075 66.539 63.983 66.539 Z" />
+  </g>
+ </g>
+</svg>

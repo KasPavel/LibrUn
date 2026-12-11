@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+   <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="86.255" y1="0.19" x2="86.256" y2="128">
+    <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+    <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+   </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <path fill="url(#id0)" d="M41.745 0.19 C-24.03 8.036 25.67 51.869 56.12 60.18 C58.933 60.948 61.545 61.796 64 62.702 C66.455 61.796 69.067 60.948 71.88 60.18 C102.33 51.869 152.03 8.036 86.255 0.19 C156.941 -0.077 125.174 54.353 83.902 74.532 C98.2 88.651 93.382 107.121 78.465 118.19 C95.458 122.13 117.301 116.768 123.361 93.109 C123.284 106.245 119.767 117.817 101.109 124.221 C87.468 128.903 74.638 128.687 64 125.414 C53.363 128.687 40.532 128.903 26.891 124.221 C8.234 117.817 4.716 106.245 4.639 93.109 C10.699 116.768 32.542 122.13 49.535 118.19 C34.618 107.121 29.8 88.651 44.098 74.532 C2.826 54.353 -28.941 -0.077 41.745 0.19 Z M64 111.588 C72.116 105.206 74.493 95.702 64 86.184 C53.507 95.702 55.884 105.206 64 111.588 Z" />
+ </g>
+</svg>

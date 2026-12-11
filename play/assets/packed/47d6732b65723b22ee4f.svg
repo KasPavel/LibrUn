@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="73.596" y1="0" x2="73.597" y2="128.893">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="73.596" y1="0" x2="73.597" y2="128.893">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="73.596" y1="0" x2="73.597" y2="128.893">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <g id="_1526296377184">
+   <path fill="url(#id0)" d="M51.683 28.058 C51.683 38.06 57.949 37.118 62.023 45.243 C67.65 56.469 55.91 67.901 50.969 78.384 C44.713 91.661 50.151 106.834 61.493 115.251 C71.854 122.939 84.553 127.139 97.378 128 L86.167 121.842 C66.954 110.249 53.737 94.612 70.769 72.798 C79.997 60.978 86.954 56.345 72.878 38.93 C59.832 22.79 64.771 16.676 73.596 0 C65.875 4.296 51.683 18.959 51.683 28.058 Z" />
+   <path fill="url(#id1)" d="M19.349 49.703 C20.495 50.499 28.761 51.527 32.539 58.961 C37.96 69.631 28.702 78.778 28.702 92.727 C28.702 105.76 43.384 114.906 55.424 114.906 C48.909 109.244 41.007 106.74 37.361 97.696 C31.875 84.089 47.444 74.699 39.662 59.587 C36.091 52.651 27.084 47.901 19.349 49.703 Z" />
+   <path fill="url(#id2)" d="M102.373 57.371 C99.622 63.245 92.681 67.544 87.596 70.92 C72.658 80.838 63.646 101.293 82.414 111.967 C62.961 82.917 99.554 80.583 107.081 63.414 C110.642 55.292 107.737 44.704 102.456 37.946 C103.932 44.281 105.272 51.181 102.373 57.371 Z" />
+  </g>
+ </g>
+</svg>

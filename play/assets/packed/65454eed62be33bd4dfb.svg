@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128.001" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128.001" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+    <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128.001" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#E8C85F" />
+     <stop offset="1" stop-opacity="1" stop-color="#E0BD4C" />
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <g id="_1746962065664">
+   <path fill="url(#id0)" d="M109.992 88.913 C130.608 71.18 129.447 35.649 126.099 11.384 C121.963 46.818 117.799 50.901 98.357 78.543 C85.642 96.62 68.617 102.941 47.749 107.931 C71.803 108.117 91.216 105.065 109.992 88.913 Z" />
+   <path fill="url(#id1)" d="M6.152 128 C65.995 99.553 62.435 44.898 110.15 30.866 C60.717 38.583 54.84 92.619 0 110.181 L6.152 128 Z" />
+   <path fill="url(#id2)" d="M32.388 48.532 C40.451 41.36 63.551 33.796 74.824 29.41 C89.591 23.665 121.195 16.475 124.542 0 C112.824 25.494 43.51 1.382 21.702 46.782 C14.515 61.743 19.009 73.022 24.205 87.611 C22.679 73.915 20.52 59.089 32.388 48.532 Z" />
+  </g>
+ </g>
+</svg>

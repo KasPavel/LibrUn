@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"
+viewBox="0 0 128000 128000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="128000" y1="0" x2="128000" y2="128000">
+     <stop offset="0" stop-opacity="1" stop-color="#A3E862"/>
+     <stop offset="1" stop-opacity="1" stop-color="#94E04B"/>
+    </linearGradient>
+     <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="83840" y1="0" x2="83840" y2="128000">
+      <stop offset="0" stop-opacity="1" stop-color="#A3E862"/>
+      <stop offset="1" stop-opacity="1" stop-color="#94E04B"/>
+     </linearGradient>
+     <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="83840" y1="0" x2="83840" y2="128000">
+      <stop offset="0" stop-opacity="1" stop-color="#A3E862"/>
+      <stop offset="1" stop-opacity="1" stop-color="#94E04B"/>
+     </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2010141522976">
+   <path fill="url(#id0)" d="M38730 61370c-1300,-2040 -3200,-5480 -4880,-8120 -9770,950 -28210,2890 -33850,9380 10030,0 20080,-470 30010,-470 2230,3340 8220,16280 10310,17810l17350 -44540c2280,11270 11410,56370 14540,68460 4540,-11040 14760,-40140 18280,-49710 1740,3770 3440,7070 5160,10320 7100,-680 28130,-1750 32350,-7500 -8700,0 -18320,-740 -27200,-940 -4180,-7820 -7530,-16420 -10410,-23630l-15840 38630c-200,-2400 -1350,-5590 -1840,-8000l-12700 -58110c-2270,6160 -18500,48870 -21280,56420z"/>
+   <g>
+    <path fill="url(#id1)" d="M102890 90610c8770,7800 17140,11260 25110,10390 -10400,-6740 -18770,-15300 -25110,-25680 -2900,11560 -9250,19550 -19050,23950 9800,-190 16150,-3070 19050,-8660z"/>
+    <path fill="url(#id2)" d="M102890 112520c8770,7800 17140,11260 25110,10390 -10400,-6740 -18770,-15300 -25110,-25680 -2900,11560 -9250,19550 -19050,23950 9800,-190 16150,-3070 19050,-8660z"/>
+   </g>
+  </g>
+ </g>
+</svg>

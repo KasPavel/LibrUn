@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"
+viewBox="0 0 128000 128000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+     <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="83840" y1="92270" x2="83840" y2="220270">
+      <stop offset="0" stop-opacity="1" stop-color="#E86462"/>
+      <stop offset="1" stop-opacity="1" stop-color="#E04D4B"/>
+     </linearGradient>
+     <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="83840" y1="48450" x2="83840" y2="176460">
+      <stop offset="0" stop-opacity="1" stop-color="#E86462"/>
+      <stop offset="1" stop-opacity="1" stop-color="#E04D4B"/>
+     </linearGradient>
+    <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="128000" y1="0" x2="128000" y2="128000">
+     <stop offset="0" stop-opacity="1" stop-color="#E86462"/>
+     <stop offset="1" stop-opacity="1" stop-color="#E04D4B"/>
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2048033678640">
+   <g>
+    <path fill="url(#id0)" d="M102890 107750c8770,-7800 17140,-11260 25110,-10390 -10400,6740 -18770,15310 -25110,25690 -2900,-11570 -9250,-19560 -19050,-23960 9800,190 16150,3080 19050,8660z"/>
+    <path fill="url(#id1)" d="M102890 85840c8770,-7800 17140,-11260 25110,-10390 -10400,6740 -18770,15310 -25110,25680 -2900,-11560 -9250,-19550 -19050,-23950 9800,190 16150,3080 19050,8660z"/>
+   </g>
+   <path fill="url(#id2)" d="M54280 99550c3150,-5350 10510,-12910 15390,-17360 13350,-12160 27930,-25890 29780,-42790 3650,-33350 -30150,-46160 -49600,-19460 -1420,-5300 -8230,-10880 -13020,-13060 -23350,-10580 -54310,24520 -24660,53990 7610,7570 21810,19870 27210,26560l10470 16410c0,-10520 -2740,-16670 -8370,-24210l-10170 -11840c-5540,-5480 -8750,-12030 -12440,-18640 -6610,-11830 -4680,-22660 6180,-26390 16960,-5820 23020,14500 25610,16400 1740,-7460 10750,-17840 18490,-19560 25280,-5620 21930,15820 19220,25930 -3240,12080 -11760,20610 -21170,29760 -5430,5270 -12430,15460 -12920,24260z"/>
+  </g>
+ </g>
+</svg>

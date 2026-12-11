@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+   <radialGradient id="id0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.38184E-05 1 -1.00002 7.38184E-05 127.996 -0.005)" cx="64" cy="64" r="200.6" fx="64" fy="64">
+    <stop offset="0" stop-opacity="1" stop-color="#E8C963" />
+    <stop offset="0.8" stop-opacity="1" stop-color="#E8C963" />
+    <stop offset="0.901961" stop-opacity="1" stop-color="#E0BD4C" />
+    <stop offset="1" stop-opacity="1" stop-color="#E8C963" />
+   </radialGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <path fill="url(#id0)" d="M6.58 64 C6.58 32.29 32.29 6.58 64 6.58 C95.71 6.58 121.42 32.29 121.42 64 C121.42 95.71 95.71 121.42 64 121.42 C32.29 121.42 6.58 95.71 6.58 64 Z M12.66 64 C12.66 35.65 35.65 12.66 64 12.66 C92.35 12.66 115.34 35.65 115.34 64 C115.34 92.35 92.35 115.34 64 115.34 C35.65 115.34 12.66 92.35 12.66 64 Z M64 10.14 C34.25 10.14 10.14 34.25 10.14 64 C10.14 93.75 34.25 117.86 64 117.86 C93.75 117.86 117.86 93.75 117.86 64 C117.86 34.25 93.75 10.14 64 10.14 Z M64 0 C28.65 0 0 28.65 0 64 C0 99.35 28.65 128 64 128 C99.35 128 128 99.35 128 64 C128 28.65 99.35 0 64 0 Z" />
+  <path fill="#333333" d="M64 6.58 C32.29 6.58 6.58 32.29 6.58 64 C6.58 95.71 32.29 121.42 64 121.42 C95.71 121.42 121.42 95.71 121.42 64 C121.42 32.29 95.71 6.58 64 6.58 Z M10.14 64 C10.14 34.25 34.25 10.14 64 10.14 C93.75 10.14 117.86 34.25 117.86 64 C117.86 93.75 93.75 117.86 64 117.86 C34.25 117.86 10.14 93.75 10.14 64 Z" />
+ </g>
+</svg>

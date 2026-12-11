@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+    <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+    <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128.01" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+    <linearGradient id="id3" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+    <linearGradient id="id4" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+    <linearGradient id="id5" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="128" y2="128">
+     <stop offset="0" stop-opacity="1" stop-color="#C862E8" />
+     <stop offset="1" stop-opacity="1" stop-color="#BC4BE0" />
+    </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <g id="_1523340757296">
+   <path fill="url(#id0)" d="M125.46 81.75 C121.81 80.29 116.75 81.01 114.99 84.94 C114.08 84.5 113.45 83.49 112.73 82.72 L104.62 73.47 C101.96 70.41 99.46 67.09 97.51 63.55 L95.98 60.84 C93.2 55.64 90.12 48.5 91.32 42.31 C92.44 36.54 94.53 31.93 99.49 29.84 C100.79 30.47 103.01 33.67 103.86 34.92 C109.61 43.39 109.18 54.22 113.74 64.11 C115.93 68.87 118.72 74.42 122.39 78.07 L125.46 81.75 Z" />
+   <path fill="url(#id1)" d="M5.08 75.64 C9.34 75.64 11.61 77.59 13.23 80.97 C15.35 79.55 19.27 75.74 21.15 73.83 C21.99 72.98 22.29 72.84 23.18 72.1 C23.89 71.5 24.41 70.89 25.07 70.23 C26.47 68.84 27.3 67.66 28.68 66.31 C30.13 64.88 30.86 63.83 32.15 62.25 C35.76 57.82 41.71 48.75 38.87 42.78 C37.86 40.66 32.92 36.64 32.37 34.55 L31.74 34.55 C31.51 35.39 26.89 40.13 25.36 43.22 C21.42 51.18 20.68 55.68 15.24 63.84 C11.85 68.93 8.95 71.37 5.08 75.64 Z" />
+   <path fill="url(#id2)" d="M72.83 23.25 C72.94 24.52 74.09 26.94 74.51 28.47 C77.18 38.11 72.62 48.71 64.24 50.42 C59.16 51.45 52.26 49.61 47.94 47.51 C47.03 47.07 46.37 46.85 45.54 46.47 C44.71 46.08 44.19 45.66 43.35 45.21 C43.69 46.51 44.83 47.66 45.54 48.66 C61.68 71.51 55.84 70.54 49.62 93.83 C58.62 89.51 68.03 102.69 68.75 111.4 C75.35 106.57 75.85 96.33 90.71 99.79 C86.4 81.27 74.11 48.6 97.27 29.18 C97.93 28.63 97.97 28.96 98.24 27.96 C97.04 27.68 93.9 25.57 90.52 24.39 C85.23 22.53 82.69 22.63 77.22 22.63 C75.22 22.63 74.47 23.12 72.83 23.25 Z" />
+   <path fill="url(#id3)" d="M29.86 20.12 C29.86 25 30.54 28.64 33.17 32.48 C36.78 37.74 42.18 42.01 48.23 44.41 C55.16 47.15 62.98 49.23 68.37 42.64 C73.91 35.87 71.44 23.19 67.37 16.48 C62.88 9.08 56.45 4.12 47.11 4.12 C42.6 4.12 37.57 6.6 35.26 8.89 C32.49 11.65 29.86 15.75 29.86 20.12 Z" />
+   <path fill="url(#id4)" d="M114.98 87.6 C113.29 89.7 112.15 92.56 111.48 95.11 L110.39 100.14 C108.33 109.59 104.96 115.58 96.49 120.99 L91.88 123.77 C96.69 124.19 100.36 123.36 105.04 121.66 C122.52 115.29 135.14 86.93 123.49 83.72 C121.99 83.31 120.46 83.54 119.07 84.17 C117.77 84.76 116.13 86.18 114.98 87.6 Z" />
+   <path fill="url(#id5)" d="M5.15 104.66 C9.51 112.04 12.68 116.31 20.57 120.4 C23.11 121.72 26.6 122.9 29.51 123.06 C26.99 120.43 24.13 118.65 21.75 114.89 C21.07 113.8 20.68 113.41 20.31 112.66 C17.98 108.03 16.41 104.7 15.87 99.18 C15.37 94.02 16.17 88.79 12.61 82.76 C10.29 78.84 6.54 76.88 2.52 79.25 C-2.83 82.42 1.44 98.38 5.15 104.66 Z" />
+  </g>
+ </g>
+</svg>

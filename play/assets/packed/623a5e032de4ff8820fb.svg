@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="128px" height="128px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 128 128">
+ <defs>
+   <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="122.65" y1="0" x2="122.66" y2="128">
+    <stop offset="0" stop-opacity="1" stop-color="#6462E8" />
+    <stop offset="1" stop-opacity="1" stop-color="#4D4BE0" />
+   </linearGradient>
+ </defs>
+ <g id="Слой_x0020_1">
+  <polygon fill="url(#id0)" points="102.19,43.64 70.07,48.1 77.74,0 25.81,77.01 55.69,70.31 33.48,128 " />
+ </g>
+</svg>
