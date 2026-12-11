@@ -1,11 +1,12 @@
+.hero .logo { display: block; width: min(340px, 100%); height: auto; margin: 0 auto; }
 .hero h1 { margin: 0; line-height: 0; }
-.wordmark { display: block; width: min(320px, 85%); height: auto; margin: -10px auto 0; }
+.wordmark { display: block; width: min(170px, 50%); height: auto; margin: 0 auto 20px; }
 .hero .intro { max-width: 760px; margin-top: 0; font-size: 25px; }
 .pitch { max-width: 760px; margin: 16px auto 0; font-size: 20px; color: #cfc5ac; }
 .notice .beta { color: #e8c85f; font-weight: 400; }
 .card { background: none; isolation: isolate; }
 .card::before {
-  content: ""; position: absolute; inset: 6px; z-index: -1;
+  content: ""; position: absolute; inset: 6px 8px; z-index: -1;
   background: #171715 url('assets/leather_dark.png') center / 512px;
   clip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px,
     100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%,
@@ -17,3 +18,9 @@
   .hero .intro { font-size: 23px; }
   .pitch { font-size: 19px; }
 }
+
+.benefits { max-width: 760px; margin: 26px auto 0; }
+.benefits section + section { margin-top: 22px; }
+.benefits h2 { font-family: Amatic, serif; font-size: 34px; line-height: 1.2; color: #e8c85f; margin: 0 0 8px; }
+.benefits p { font-size: 20px; color: #cfc5ac; margin: 0; }
+@media(max-width:850px) { .benefits p { font-size: 19px; } }
